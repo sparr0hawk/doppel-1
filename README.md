@@ -1,20 +1,28 @@
-![Doppel-1 Current Status](/img/doppel1status.png)
-Doppel-1 As of 2026/09/18
-
 # About the "Doppel-1"
 This repository contains the "Doppel-1", an Apple-1 Replica PCB. It is unique among clone boards in that the source design files are completely open-source, and It is built in standard EDA fashion, where each component on the board is linked to a symbol on a full schematic of the apple-1. This also allows for generating gerber files at the source, easy modification, and the ability to highlight trace sets on the board via the net selector. This makes it very useful when diagnosing build issues. It also features a near full set of 3d components, which allows an accurate step file to be exported.
 
-![Doppel-1 3D](/img/d13d.png)
-Doppel-1 within KiCad 3D Viewer
+[Schematic](./d1.pdf)
+
+[CSV BOM](./d1.csv)
+
+[Gerbers](./gerbers/)
+
+## Front Copper
+![Doppel-1 Front Copper](./img/d1-F_Cu.svg)
+
+## Back Copper
+![Doppel-1 Back Copper](./img/d1-B_Cu.svg)
+
+## Front Silkscreen
+![Doppel-1 Front Silkscreen](./img/d1-F_Silkscreen.svg)
 
 Great care has been taken to create a custom library of footprints that match the original apple-1. In fact, every symbol on the board is custom. This preserves the aesthetics of the pads and silkscreens while allowing for pin-pin linkage from the schematic.
 
 Clarifying remarks have been made to ensure that the PCB is being fabricated to make a reasonable replica. If you desire to make your own board from these files, please read the Manufacturing Notes below.
 
 ## History
+
 This project started by importing the gerber files for the "PCB-11" replica that I found on [Applefritter Forums](https://www.applefritter.com/content/apple-1-replica-gerber-files), which were posted originally on a facebook group. It is the only clone board that I know of where the gerber files have been made publicly available. Little by little, I began replacing gerber features with native KiCad features, until there was almost nothing left of the original gerber (see "Open Issues..." Below). A theseus ship of sorts, but improved.
-
-
 
 ## Open Issues of the Doppel-1
 
