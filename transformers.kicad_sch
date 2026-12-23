@@ -2429,7 +2429,7 @@
 			(uuid "29561829-4ffd-4385-81d9-ff78ad173217")
 		)
 		(instances
-			(project "mainboard"
+			(project "d1"
 				(path "/b38b6155-24ef-4e7a-9d9a-2cb213939c19/ce884242-f600-4f09-b1c9-b574d7c26c83"
 					(reference "T1")
 					(unit 1)
@@ -2522,7 +2522,7 @@
 			(uuid "35c64329-436e-4767-98e7-8c8afe90742e")
 		)
 		(instances
-			(project "mainboard"
+			(project "d1"
 				(path "/b38b6155-24ef-4e7a-9d9a-2cb213939c19/ce884242-f600-4f09-b1c9-b574d7c26c83"
 					(reference "T2")
 					(unit 1)
@@ -2607,7 +2607,7 @@
 			(uuid "07b02631-1f6f-4a66-8ff8-a245f577408a")
 		)
 		(instances
-			(project "mainboard"
+			(project "d1"
 				(path "/b38b6155-24ef-4e7a-9d9a-2cb213939c19/ce884242-f600-4f09-b1c9-b574d7c26c83"
 					(reference "SW1")
 					(unit 1)
@@ -2692,7 +2692,7 @@
 			(uuid "160df2cb-e0f4-42d2-809d-ec6d45ff7331")
 		)
 		(instances
-			(project "mainboard"
+			(project "d1"
 				(path "/b38b6155-24ef-4e7a-9d9a-2cb213939c19/ce884242-f600-4f09-b1c9-b574d7c26c83"
 					(reference "F1")
 					(unit 1)
@@ -2715,7 +2715,7 @@
 		(in_bom no)
 		(on_board no)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d36b31b")
 		(property "Reference" "P1"
 			(at 66.675 75.565 0)
@@ -2781,7 +2781,7 @@
 			(uuid "92f87a80-2c12-4c18-bea9-fbc71fc3f90f")
 		)
 		(instances
-			(project "mainboard"
+			(project "d1"
 				(path "/b38b6155-24ef-4e7a-9d9a-2cb213939c19/ce884242-f600-4f09-b1c9-b574d7c26c83"
 					(reference "P1")
 					(unit 1)
@@ -2880,7 +2880,7 @@
 			(uuid "5866bb89-faab-4537-9290-7c8d0b3e7c1b")
 		)
 		(instances
-			(project "mainboard"
+			(project "d1"
 				(path "/b38b6155-24ef-4e7a-9d9a-2cb213939c19/ce884242-f600-4f09-b1c9-b574d7c26c83"
 					(reference "J15")
 					(unit 1)

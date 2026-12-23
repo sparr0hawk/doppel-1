@@ -150,7 +150,7 @@
         "allow_blind_buried_vias": false,
         "allow_microvias": false,
         "max_error": 0.005,
-        "min_clearance": 0.254,
+        "min_clearance": 0.127,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.635,
         "min_groove_width": 0.0,
@@ -165,7 +165,7 @@
         "min_through_hole_diameter": 0.3,
         "min_track_width": 0.254,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 1.27,
+        "min_via_diameter": 0.762,
         "solder_mask_clearance": 0.051,
         "solder_mask_min_width": 0.25,
         "solder_mask_to_copper_clearance": 0.0,
@@ -556,7 +556,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "apple1.net",
-      "plot": "../",
+      "plot": "img/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -658,7 +658,7 @@
         }
       ],
       "filter_string": "",
-      "group_symbols": false,
+      "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
@@ -711,7 +711,7 @@
   "sheets": [
     [
       "b38b6155-24ef-4e7a-9d9a-2cb213939c19",
-      "mainboard"
+      "d1"
     ],
     [
       "00000000-0000-0000-0000-00005d344fd9",
