@@ -33,6 +33,7 @@ This project started by importing the gerber files for the "PCB-11" replica that
 * a few remaining schematic parity errors.
 * some footprints still don't have 3d models assigned. I think at this time only the molex 4-pin and 6-pin
 * I would like to develop a custom font based off the text on this board, so it can be applied as text elements rather than drawn shapes.
+* I need to rename all ics with the prefix "U" instead of just their grid letters
 
 ## Design Notes And Changes
 I have made some remarks about my observations so far:
