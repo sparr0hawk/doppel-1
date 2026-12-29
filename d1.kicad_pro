@@ -561,7 +561,7 @@
       "step": "",
       "vrml": ""
     },
-    "page_layout_descr_file": "kicad-embed://apple1template.kicad_wks"
+    "page_layout_descr_file": ""
   },
   "schematic": {
     "annotate_start_num": 0,
@@ -662,7 +662,7 @@
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Reference"
+      "sort_field": "Footprint"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,

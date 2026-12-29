@@ -1,6 +1,8 @@
 # About the "Doppel-1"
 This repository contains the "Doppel-1", an Apple-1 Replica PCB. It is unique among clone boards in that the source design files are completely open-source, and It is built in standard EDA fashion, where each component on the board is linked to a symbol on a full schematic of the apple-1. This also allows for generating gerber files at the source, easy modification, and the ability to highlight trace sets on the board via the net selector. This makes it very useful when diagnosing build issues. It also features a near full set of 3d components, which allows an accurate step file to be exported.
 
+This KiCad project is reliant on my daughter repository `kicad-vintage`. please clone and set up your environment before modifying
+
 [Schematic](./d1.pdf)
 
 [CSV BOM](./d1.csv)
